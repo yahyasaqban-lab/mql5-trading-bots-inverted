@@ -1,0 +1,18 @@
+// Vega Trend EA - Hybrid (All Strategies) Setfile
+// Recommended: XAUUSD M15, $2000+
+
+Strategy=4
+RiskPercent=1.0
+StopLossATR=1.5
+TakeProfitRR=2.0
+UseTrailingStop=true
+TrailingStartATR=1.0
+TrendFilterMA=200
+OnlyTradeWithTrend=true
+MaxSpread=25
+ScalpFastMA=5
+ScalpSlowMA=20
+BreakoutPeriod=20
+MomRSI=14
+VolBBPeriod=20
+VolATR=14

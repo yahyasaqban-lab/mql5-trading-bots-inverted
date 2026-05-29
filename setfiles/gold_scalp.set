@@ -1,0 +1,14 @@
+// Vega Trend EA - Gold Scalping Setfile
+// Recommended: XAUUSD M15, $1000+
+
+Strategy=0
+RiskPercent=0.5
+FixedLot=0.01
+StopLossATR=1.2
+TakeProfitRR=1.5
+UseTrailingStop=true
+TrailingStartATR=0.8
+ScalpFastMA=5
+ScalpSlowMA=21
+MaxSpread=25
+MinSLPoints=80

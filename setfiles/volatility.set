@@ -1,0 +1,14 @@
+// Vega Trend EA - Volatility Setfile
+// Recommended: XAUUSD M5, $500+
+
+Strategy=3
+RiskPercent=0.5
+FixedLot=0.01
+StopLossATR=1.0
+TakeProfitRR=1.5
+UseTrailingStop=true
+TrailingStartATR=0.5
+VolBBPeriod=20
+VolATR=14
+MaxSpread=20
+MinSLPoints=50

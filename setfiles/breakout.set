@@ -1,0 +1,12 @@
+// Vega Trend EA - Breakout Setfile
+// Recommended: XAUUSD M30, $2000+
+
+Strategy=1
+RiskPercent=1.0
+StopLossATR=1.5
+TakeProfitRR=2.5
+BreakoutPeriod=20
+BreakoutMinPips=8
+MaxSpread=20
+TrendFilterMA=200
+OnlyTradeWithTrend=true

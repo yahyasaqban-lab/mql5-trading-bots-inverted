@@ -1,0 +1,15 @@
+// Vega Trend EA - Momentum Setfile
+// Recommended: NAS100, US30, BTCUSD H1, $1000+
+
+Strategy=2
+RiskPercent=1.0
+StopLossATR=2.0
+TakeProfitRR=2.0
+MomRSI=14
+MomRSIOverbought=70
+MomRSIOversold=30
+MomMACDFast=12
+MomMACDSlow=26
+MomMACDSignal=9
+TrendFilterMA=200
+OnlyTradeWithTrend=true
